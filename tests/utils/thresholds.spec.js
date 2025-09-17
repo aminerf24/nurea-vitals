@@ -19,7 +19,7 @@ describe('evaluateStatus', () => {
     expect(evaluateStatus(p)).toBe('STABLE');
   });
 
-  it('retourne WATCH si un seul paramètre est hors norme (ex: HR élevé pour adulte)', () => {
+  it('retourne WATCH si un seul paramètre est hors norme (HR élevé pour adulte)', () => {
     const p = makePatient({ age: 30, hr: 95, temp: 37.0, bp: { systolic: 125, diastolic: 75 } });
     expect(evaluateStatus(p)).toBe('WATCH');
   });

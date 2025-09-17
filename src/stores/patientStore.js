@@ -28,19 +28,18 @@ export const usePatientStore = defineStore('patient', {
           this.intervalId = null;
         }
 
-        // démarre les updates périodiques (60s)
+        // démarre les updates (60s)
         this.intervalId = setInterval(() => {
           this.patients = simulatePatientsUpdate(this.patients).map(p => ({ ...p, status: evaluateStatus(p) }));
           this.lastUpdated = Date.now();
         }, 60_000);
       } catch (err) {
         this.error = err;
-        console.error('Error initializing patients:', err);
+        console.error('Error patients:', err);
       } finally {
         this.loading = false;
       }
     },
-
 
     stopUpdates() {
       if (this.intervalId) {
@@ -52,7 +51,6 @@ export const usePatientStore = defineStore('patient', {
     updatePatient(updated) {
       const idx = this.patients.findIndex(p => p.id === updated.id);
       if (idx !== -1) {
-        // on fusionne uniquement les champs éditables
         this.patients[idx] = { ...this.patients[idx], ...updated };
         this.patients[idx].status = evaluateStatus(this.patients[idx]);
       }
