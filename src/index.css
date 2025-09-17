@@ -1,0 +1,131 @@
+/* Reset & Base */
+* {
+    box-sizing: border-box;
+  }
+  
+  html,
+  body,
+  #app {
+    height: 100%;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: #f7fafc; 
+    color: #0f172a;
+  }
+  
+  /* Layout */
+  .app {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 16px;
+  }
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  
+  .row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+  
+  /* Card */
+  .card {
+    background: #fff;
+    padding: 14px;
+    border-radius: 10px;
+    box-shadow: 0 1px 6px rgba(2, 6, 23, 0.06);
+    margin-bottom: 12px;
+  }
+  
+  /* Badges */
+  .badge {
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-weight: 700;
+  }
+  
+  .badge-green {
+    background: #ecfdf5;
+    color: #065f46;
+  }
+  
+  .badge-yellow {
+    background: #fffbeb;
+    color: #92400e;
+  }
+  
+  .badge-red {
+    background: #fff1f2;
+    color: #991b1b;
+  }
+  
+  /* Forms & Inputs */
+  .input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #e6e9ee;
+    border-radius: 8px;
+  }
+  
+  .form-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  
+  .form-row input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #e6e9ee;
+    border-radius: 6px;
+  }
+  
+  /* Buttons */
+  .button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #fff;
+    cursor: pointer;
+  }
+  
+  /* Small text */
+  .small {
+    font-size: 13px;
+    color: #6b7280;
+  }
+  
+  /* Canvas wrapper */
+  .canvas-wrap {
+    background: #fff;
+    padding: 12px;
+    border-radius: 8px;
+  }
+
+  /* Alerts */
+  .alert {
+    padding: 10px;
+    border: 1px solid #fee2e2;
+    border-radius: 8px;
+    background: #fff5f5;
+    color: #7f1d1d;
+  }
+  
+  /* Responsive */
+  @media (max-width: 600px) {
+    .row {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+  
